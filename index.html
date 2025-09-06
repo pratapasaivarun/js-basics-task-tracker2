@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Easy Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📋 My Task Tracker</h1>
+
+  <!-- ✅ BUG #1 FIXED: Input tag was missing closing '>' earlier -->
+  <input id="taskInput" placeholder="Write a task here...">
+
+  <button id="addBtn">Add Task</button>
+  <button id="clearBtn">Clear All</button>
+
+  <!-- ✅ BUG #4 & #7 FIXED: Added empty state message here -->
+  <div id="taskList">
+    <p id="emptyMsg">No tasks yet.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
